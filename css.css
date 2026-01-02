@@ -1,0 +1,29 @@
+.title{
+    color: blue;
+}
+
+.card:hover{
+    background-color: rgb(111, 33, 156);
+    color: white;
+    border-color:  rgb(111, 33, 156);
+}
+.card:{
+    border-color:  rgb(111, 33, 156);
+}
+#cb1:{
+    background-color:  rgb(111, 33, 156);
+}
+.footer {
+      background: #3f3147;
+      color: white;
+      padding: 20px;
+      text-align: center;
+}
+textarea {
+  resize: vertical;
+}
+
+.form-check-label {
+  font-weight: 500;
+}
+
